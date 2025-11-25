@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "347854339472",
+    "project_id": "quan-ly-truong-hoc",
+    "storage_bucket": "quan-ly-truong-hoc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347854339472:android:3a4fd1f718582361200715",
+        "android_client_info": {
+          "package_name": "com.example.quan_ly_truong_hoc_th4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGIiU_qWb8ygTamQ_5OR5EmsmtD2Z3zj8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
